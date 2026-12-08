@@ -25,7 +25,7 @@ let mainWindow = null;
 let tray = null;
 let playerWindow = null;
 let settings = {
-  serverUrl: 'http://127.0.0.1:8081',
+  serverUrl: 'http://0.0.0.0:8081',
   autoStart: false,
   notifications: true,
   serverUrlSaved: false,
@@ -321,7 +321,7 @@ async function updateCloudflareLanDNS() {
 
 function localTVUrl(pathname = '/tv/') {
   const lan = getLanIPv4();
-  const address = lan?.address || '127.0.0.1';
+  const address = lan?.address || '0.0.0.0';
   return `http://${address}:8081${pathname}`;
 }
 

@@ -314,7 +314,7 @@ async function testConnection() {
 }
 
 async function refreshSamsungStatus() {
-  const target = settings.serverUrl || 'http://127.0.0.1:8081';
+  const target = settings.serverUrl || 'http://0.0.0.0:8081';
   const result = await API.fetchSamsungStatus(target);
   if (!result || !result.ok) {
     $('tvState').textContent = 'OFFLINE';
