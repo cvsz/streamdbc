@@ -253,7 +253,7 @@ type DVRConfig struct {
 func DefaultConfig() *Config {
 	return &Config{
 		Server: ServerConfig{
-			Host:         "127.0.0.1",
+			Host:         "0.0.0.0",
 			HTTPPort:     8080,
 			ReadTimeout:  30 * time.Second,
 			WriteTimeout: 30 * time.Second,
